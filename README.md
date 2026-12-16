@@ -4,6 +4,8 @@ Accept Touch 'n Go eWallet, FPX and card payments in Next.js through FIUU's host
 
 > **Unofficial example.** This project is not affiliated with, endorsed by, or supported by FIUU (formerly Razer Merchant Services / MOLPay). Every FIUU-specific fact here is taken from FIUU's public documentation and official GitHub repositories, linked in [References](#references). Anything that could not be confirmed is marked as such. Check the current official documentation before going live.
 
+![Checkout page with product choice and payment methods: Touch 'n Go eWallet, FPX online banking, card, or choose on FIUU](docs/checkout.png)
+
 ## Why this exists
 
 FIUU is a common payment gateway in Malaysia, but public integration examples are scarce, especially for Touch 'n Go eWallet and for modern TypeScript stacks. The official material is a long PDF and PHP snippets. This repository shows the whole hosted-payment-page flow in a current Next.js App Router app, and keeps the signing code in a small module you can copy into any Node.js project.
